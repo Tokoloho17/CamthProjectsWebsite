@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services - Camth Projects</title>
+  <style>
+    /* General Page Styles */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f4f4;
+      color: #222;
+    }
+
+    /* Navigation */
+    nav {
+      background-color: #001F3F;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      flex-wrap: wrap;
+    }
+
+    .logo img {
+      width: 150px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links li a:hover,
+    .nav-links li a.active {
+      color: #C8102E;
+    }
+
+    /* Section and Headings */
+    section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      color: #001F3F;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    section p {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 40px;
+      color: #333;
+    }
+
+    /* Services Grid */
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      justify-items: center;
+    }
+
+    .service-item {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s ease;
+      width: 100%;
+      max-width: 320px;
+    }
+
+    .service-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .service-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: contain;
+      background-color: #f9f9f9;
+      border-bottom: 2px solid #C8102E;
+    }
+
+    .service-item h3 {
+      color: #C8102E;
+      margin: 15px 0 10px;
+    }
+
+    .service-item p {
+      font-size: 0.95rem;
+      color: #333;
+      padding: 0 15px 20px;
+      line-height: 1.5;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #C8102E;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      margin-top: 50px;
+    }
+
+    /* Responsive Navigation */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        text-align: center;
+      }
+      .nav-links {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo"><img src="images/logo.png" alt="Camth Projects Logo"></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="services">
+    <h1>Our Services</h1>
+    <p>CAMTH PROJECTS provides premier electrical contracting and maintenance services.</p>
+    
+    <div class="service-grid">
+      <!-- Service 1 -->
+      <div class="service-item">
+        <img src="images/electrical-cables.png" alt="Electrical Cables Upgrades">
+        <h3>Electrical Cables Upgrades</h3>
+        <p>Upgrading residential, commercial, and industrial electrical cables for efficiency and safety.</p>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="service-item">
+        <img src="images/code-violation.png" alt="Code Violation Repair / Home Sale Inspection Repair">
+        <h3>Code Violation Repair / Home Sale Inspection Repair</h3>
+        <p>Repair and compliance services to ensure electrical systems meet legal and safety standards.</p>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="service-item">
+        <img src="images/modernization.png" alt="Modernization of Electrical Installation in Transformers">
+        <h3>Modernization of Electrical Installation in Transformers</h3>
+        <p>Upgrade and modernize transformer electrical installations for optimal performance.</p>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="service-item">
+        <img src="images/street-lights.png" alt="Installation & Maintenance of Street Lights">
+        <h3>Installation & Maintenance of Street Lights</h3>
+        <p>We provide installation, repair, and maintenance of street lighting for public and private areas.</p>
+      </div>
+
+      <!-- Service 5 -->
+      <div class="service-item">
+        <img src="images/cables-laying.png" alt="Laying of MV & LV Cables">
+        <h3>Laying of MV & LV Cables</h3>
+        <p>Installation of medium and low voltage cables for commercial and industrial projects.</p>
+      </div>
+
+      <!-- Service 6 -->
+      <div class="service-item">
+        <img src="images/minisubstations.png" alt="Installation & Maintenance of Mini Substations">
+        <h3>Installation & Maintenance of Mini Substations</h3>
+        <p>We design, install, and maintain mini substations for reliable power distribution.</p>
+      </div>
+
+      <!-- Service 7 -->
+      <div class="service-item">
+        <img src="images/meters.png" alt="Installation & Maintenance of Meters in Pillar Boxes">
+        <h3>Installation & Maintenance of Meters in Pillar Boxes</h3>
+        <p>Accurate meter installation and servicing for efficient electricity monitoring.</p>
+      </div>
+
+      <!-- Service 8 -->
+      <div class="service-item">
+        <img src="images/overhead.png" alt="Stringing Overhead Contractors">
+        <h3>Stringing Overhead Contractors</h3>
+        <p>Installation and maintenance of overhead electrical lines by experienced professionals.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Camth Projects. All rights reserved.</p>
+    <p>12 Crozier Street, Townsview, Johannesburg South | Phone: 062 827 0065 | Email: info@camthprojects.co.za</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camth Projects - Home</title>
+  <style>
+    /* === Global Styles === */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f4f4;
+      color: #222;
+    }
+
+    nav {
+      background-color: #001F3F; /* Dark Navy Blue */
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      flex-wrap: wrap;
+    }
+
+    .logo img {
+      width: 150px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links li a:hover,
+    .nav-links li a.active {
+      color: #C8102E; /* Dark Red */
+    }
+
+    header {
+      background: linear-gradient(rgba(0, 0, 50, 0.6), rgba(0, 0, 50, 0.6)), url('images/hero-bg.jpg') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      color: #001F3F;
+      border-left: 5px solid #C8102E;
+      padding-left: 10px;
+      margin-bottom: 15px;
+    }
+
+    .clients {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .client {
+      background: white;
+      border: 1px solid #ddd;
+      padding: 20px;
+      width: 280px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+
+    .testimonials {
+      background-color: #001F3F;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .testimonial {
+      max-width: 700px;
+      margin: 0 auto 30px;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    .testimonial p {
+      font-style: italic;
+    }
+
+    footer {
+      background-color: #C8102E;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+
+    /* === Responsive === */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        text-align: center;
+      }
+      .nav-links {
+        flex-direction: column;
+        gap: 10px;
+      }
+      header h1 {
+        font-size: 2rem;
+      }
+      .clients {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">
+      <img src="images/logo.png" alt="Camth Projects Logo">
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>Welcome to Camth Projects</h1>
+    <p>Providing premier electrical contracting and maintenance for public and private sectors across Johannesburg South.</p>
+  </header>
+
+  <!-- About Section -->
+  <section>
+    <h2>Welcome!</h2>
+    <p>CAMTH PROJECTS provides premier electrical contracting and maintenance for public sectors and private customers in commercial, domestic, and industrial markets throughout the south. Our electrical services include project management, design, supply, installation, testing plus commissioning, and maintenance of electrical systems.</p>
+
+    <p>We specialise in all residential and commercial areas of electrical installation and maintenance including:</p>
+    <ul>
+      <li>Local Government Contracts</li>
+      <li>Factories</li>
+      <li>LED Lighting (Car yards, Warehouses, Offices)</li>
+      <li>Schools & Shops</li>
+      <li>Office Fit Outs & Refurbishments</li>
+      <li>Servicing & Maintenance for all your electrical needs</li>
+    </ul>
+
+    <p>As market leaders in electrical maintenance in both the domestic and commercial sectors, modular building installations, and contracting, we pride ourselves on the relationships we have established with our long-term and repeat business customers. These relationships have been built over many years of quality and reliable service. By taking the time to understand our customer’s individual requirements, we ensure we provide them with the best solution based on our technical knowledge and experience.</p>
+  </section>
+
+  
+
+  <!-- Testimonials Section -->
+  <section class="testimonials">
+    <h2>What Our Clients Say</h2>
+    <div class="testimonial">
+      <p>"The team is very hardworking guys, and the quality of the work was excellent. I highly recommend his company for any project of any size."</p>
+      <strong>- AMOS BUTHANE, City Power</strong>
+    </div>
+
+    <div class="testimonial">
+      <p>"They were great, he was proactive in determining what needed to be done. The team delivered excellent results. I'm very happy with his performance."</p>
+      <strong>- AMOS BUTHANE, Brunel Engineering</strong>
+    </div>
+
+    <div class="testimonial">
+      <p>"I'm totally satisfied to the fact that ALL stages of the building progress, my concerns & opinions were seriously taken into account which gave me far greater peace of mind."</p>
+      <strong>- AMOS BUTHANE, Siyanqoba Phambili</strong>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Camth Projects. All rights reserved.</p>
+    <p>12 Crozier Street, Townsview, Johannesburg South | Phone: 062 827 0065 | Email: info@camthprojects.co.za</p>
+  </footer>
+
+</body>
+</html>
